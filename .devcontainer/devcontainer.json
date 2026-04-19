@@ -1,0 +1,8 @@
+{
+  "name": "Terraform AWS Development Environment",
+  "features": {
+    "ghcr.io/devcontainers/features/terraform:1": {},
+    "ghcr.io/devcontainers/features/aws-cli:1": {}
+  },
+  "postCreateCommand": "echo 'Development environment ready!'"
+}
